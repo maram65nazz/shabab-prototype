@@ -1,0 +1,45 @@
+{
+  "description": "Historical sample bookings, retained as inert reference data. Never auto-seeded into user storage. For manual fixtures, derive date from today + dayOffset and createdAt from fixture creation time.",
+  "bookings": [
+    {
+      "id": "b-1001",
+      "facilityId": "study-room-3",
+      "dayOffset": 1,
+      "start": 10,
+      "duration": 2,
+      "status": "pending"
+    },
+    {
+      "id": "b-1002",
+      "facilityId": "football-pitch-a",
+      "dayOffset": 3,
+      "start": 18,
+      "duration": 1,
+      "status": "confirmed"
+    },
+    {
+      "id": "b-1003",
+      "facilityId": "padel-court-2",
+      "dayOffset": 6,
+      "start": 20,
+      "duration": 1.5,
+      "status": "confirmed"
+    },
+    {
+      "id": "b-0998",
+      "facilityId": "boardroom-shmeisani",
+      "dayOffset": -5,
+      "start": 9,
+      "duration": 2,
+      "status": "completed"
+    },
+    {
+      "id": "b-0991",
+      "facilityId": "basketball-arena",
+      "dayOffset": -12,
+      "start": 19,
+      "duration": 1,
+      "status": "completed"
+    }
+  ]
+}

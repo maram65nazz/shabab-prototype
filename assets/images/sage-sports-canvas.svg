@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" fill="none">
+  <defs>
+    <linearGradient id="seam" x2="0" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".09" stop-color="white"/>
+      <stop offset=".87" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="quiet" x2="1600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity=".8"/>
+      <stop offset=".23" stop-color="white" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="white" stop-opacity=".03"/>
+      <stop offset=".77" stop-color="white" stop-opacity=".12"/>
+      <stop offset="1" stop-color="white" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="wash" x1="0" y1="250" x2="1600" y2="1030" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CAF7C" stop-opacity=".22"/>
+      <stop offset=".48" stop-color="#C7D2AD" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#8CA16F" stop-opacity=".24"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#6B7D55" opacity=".3"/>
+    </pattern>
+    <mask id="fade"><path fill="url(#seam)" d="M0 0h1600v1120H0z"/></mask>
+    <mask id="edges"><path fill="url(#quiet)" d="M0 0h1600v1120H0z"/></mask>
+  </defs>
+  <g mask="url(#fade)">
+    <!-- Broad translucent fields form a second, softer rhythm below the court lines. -->
+    <path d="M0 0h320c130 170 70 350-40 460C185 552 90 585 0 600Z" fill="url(#wash)"/>
+    <path d="M1600 280c-230 40-360 170-405 355-28 119-14 222-110 327h515Z" fill="url(#wash)"/>
+    <path d="M-80 930c325 105 514-220 835-176 291 40 500 263 925 68v215c-384 146-686-144-954-116-274 30-525 264-806 162Z" fill="url(#wash)"/>
+    <g mask="url(#edges)" stroke="#6B7D55" stroke-width="1.2">
+      <g opacity=".55">
+        <circle cx="-84" cy="240" r="185"/><circle cx="-84" cy="240" r="230"/>
+        <circle cx="-84" cy="240" r="275"/><circle cx="-84" cy="240" r="320"/>
+        <path d="M0 240h505" stroke-dasharray="8 11"/>
+        <circle cx="1610" cy="830" r="172"/><circle cx="1610" cy="830" r="218"/>
+        <circle cx="1610" cy="830" r="264"/>
+        <path d="M1270 830h330m-126-150v350" stroke-dasharray="7 12"/>
+      </g>
+      <g opacity=".36" transform="rotate(14 1490 150)">
+        <path d="M1605 38h-236v284h236m0-220h-183v151h183"/>
+        <circle cx="1510" cy="179" r="67"/>
+        <path d="M1150 0c30 164 146 275 260 310m-227-310c23 128 102 219 198 266"/>
+        <path d="M1170 0c32 148 112 239 222 286" stroke-dasharray="5 10"/>
+      </g>
+      <g opacity=".32">
+        <path d="M-70 622c325-155 514 138 770 55s482-142 970-22"/>
+        <path d="M-70 644c325-155 514 138 770 55s482-142 970-22" stroke-dasharray="7 11"/>
+        <path d="M-70 666c325-155 514 138 770 55s482-142 970-22"/>
+        <path d="M24 993c140-80 266-6 355 63m624-143h218"/>
+      </g>
+      <g opacity=".5">
+        <path d="M291 174h34m-17-17v34m960 267h34m-17-17v34M135 748h40m-20-20v40m1260-179h36m-18-18v36"/>
+        <circle cx="190" cy="540" r="11"/><circle cx="190" cy="540" r="3" fill="#6B7D55"/>
+        <circle cx="1430" cy="530" r="11"/><circle cx="1430" cy="530" r="3" fill="#6B7D55"/>
+        <path d="m1218 909 4 4-4 4-4-4Zm-104-259 4 4-4 4-4-4Z"/>
+      </g>
+      <path d="M0 675h390v340H0zm1220-190h380v220h-380z" fill="url(#dots)" stroke="none"/>
+    </g>
+  </g>
+</svg>

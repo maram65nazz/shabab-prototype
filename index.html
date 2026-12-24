@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>shabab — Book pitches, courts and meeting rooms</title>
+    <meta name="description" content="Book football pitches, basketball and padel courts, meeting rooms and study rooms across Amman.">
+  <link rel="stylesheet" href="assets/css/foundation.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <script src="assets/js/translations.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Tajawal:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/images/shabab-favicon-olive-white.ico.png" type="image/x-icon">
+
+
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- partial:header -->
+<!-- Shared navigation. TODO(BACKEND-INTEGRATION): move to _Layout.cshtml; bind identity on the server. -->
+<header id="site-header" class="site-header">
+      <div class="container site-header__inner layout-flex align-center">
+        <div class="site-header__left layout-flex align-center">
+          <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu state-icon--off" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x state-icon--on" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+          
+    <a class="brand layout-inline align-center no-shrink" href="index.html" aria-label="shabab home">
+      <span class="brand__mark">
+  <img
+    src="assets/images/shabab-favicon-olive-white.ico.png"
+    alt=""
+    width="36"
+    height="36"
+  >
+</span>
+      <span class="brand__word">shabab</span>
+    </a>
+          <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page" >Home</a>
+            <a href="items.html" >Explore facilities</a>
+            <a href="bookings.html" >My bookings</a>
+          </nav>
+        </div>
+        <div class="site-header__right layout-flex align-center">
+          <details class="city-picker positioned"><summary aria-label="Choose city"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span>Amman</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-down" class="lucide lucide-chevron-down" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="city-picker__panel"><strong>Choose city</strong><a href="items.html" data-city="Amman"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Amman <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></a><p>Our current catalogue is in Amman.</p></div></details>
+          <div class="language positioned no-shrink"><button class="language__trigger" type="button" aria-label="Choose language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu"><span class="language__code" translate="no">EN</span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><div class="language__menu" id="language-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" data-language="en" aria-checked="true" tabindex="-1"><span lang="en" dir="ltr" translate="no">English</span><span class="language__check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" data-language="ar" aria-checked="false" tabindex="-1"><span lang="ar" dir="rtl" translate="no">العربية</span><span class="language__check" aria-hidden="true">✓</span></button></div></div>
+          <a class="btn btn-primary login-link" href="login.html">Login <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+          <div class="profile positioned" hidden>
+            <button class="profile__trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" aria-label="Account menu">
+              <img src="assets/images/avatar-user.jpg" alt="" width="34" height="34">
+            </button>
+            <div class="profile__menu" id="profile-menu" role="menu" aria-label="Account">
+              <div class="profile__head layout-flex align-center">
+                <img src="assets/images/avatar-user.jpg" alt="Profile photo of " width="44" height="44">
+                <div>
+                  <div class="profile__name"></div>
+                  <div class="profile__email" title=""></div>
+                </div>
+              </div>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="account.html#profile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-round-pen" class="lucide lucide-user-round-pen" aria-hidden="true"><path d="M2 21a8 8 0 0 1 10.821-7.487"></path><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path><circle cx="10" cy="8" r="5"></circle></svg> Edit Profile</a>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="bookings.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-check" class="lucide lucide-calendar-check" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg> My Bookings</a>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="account.html#settings"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" class="lucide lucide-settings" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg> Settings</a>
+              <div class="profile__sep" role="separator"></div>
+              <button class="profile__item profile__item--danger layout-flex align-center full-width" role="menuitem" type="button" data-action="logout"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg> Log Out</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Main">
+        <a href="index.html" aria-current="page" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="house" class="lucide lucide-house" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> Home</a>
+        <a href="items.html" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" class="lucide lucide-layout-grid" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg> All facilities</a>
+        <a href="bookings.html" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="history" class="lucide lucide-history" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l4 2"></path></svg> My bookings</a>
+      </nav>
+</header>
+<!-- /partial:header -->
+
+
+  <!-- Signature discovery: GET parameters are consumed by the catalogue controller. -->
+  <section class="signature" aria-labelledby="signature-title">
+    <div class="signature-art" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="signature-categories layout-flex" aria-label="Activity categories" id="header-categories"><a href="items.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" class="lucide lucide-layout-grid" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg>All facilities</a><a href="items.html?category=football" data-category="football"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-dot" class="lucide lucide-circle-dot" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="1"></circle></svg>Football</a><a href="items.html?category=basketball" data-category="basketball"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="dribbble" class="lucide lucide-dribbble" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"></path><path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"></path><path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"></path></svg>Basketball</a><a href="items.html?category=padel" data-category="padel"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-dot" class="lucide lucide-circle-dot" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="1"></circle></svg>Padel</a><a href="items.html?category=tennis" data-category="tennis"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-dot" class="lucide lucide-circle-dot" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="1"></circle></svg>Tennis</a><a href="items.html?category=meeting" data-category="meeting"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Meeting rooms</a><a href="items.html?category=study" data-category="study"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open" class="lucide lucide-book-open" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>Study rooms</a><a href="items.html?category=coworking" data-category="coworking"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="laptop" class="lucide lucide-laptop" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"></path></svg>Coworking</a></nav>
+      <div class="signature-copy">
+        <span class="eyebrow">YOUR GAME. YOUR SPACE.</span>
+        <h1 id="signature-title"><span>Play more.</span> <em>Meet better.</em></h1>
+        <p>Discover sports venues and inspiring spaces to meet and focus in Amman.</p>
+      </div>
+      <form class="discovery-bar layout-grid positioned" action="items.html" aria-label="Find a facility">
+        <div class="field search-keyword layout-grid"><label for="home-query">Search</label><input class="form-control" id="home-query" name="q" type="search" placeholder="Facility, sport or keyword"></div>
+        <div class="field layout-grid"><label for="home-category">What’s the plan?</label><select class="form-select" name="category" id="home-category"><option value="">All activities</option></select></div>
+        <div class="field layout-grid"><label for="home-location">Neighbourhood</label><select class="form-select" name="location" id="home-location"><option value="">All neighbourhoods</option></select></div>
+        <div class="field layout-grid"><label for="home-date">Date</label><input class="form-control" type="date" name="date" id="home-date"></div>
+        <button class="btn btn-primary btn-lg" type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg> Find your space</button>
+      </form>
+      <div class="discovery-note signature-note layout-flex flow-wrap align-center space-between"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" class="lucide lucide-compass" aria-hidden="true"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path><circle cx="12" cy="12" r="10"></circle></svg> 7 ways to make the most of your day</span><span>Explore our sample catalogue · Bookings are a demo</span></div>
+    </div>
+  </section>
+
+  <main id="main" class="page">
+    <div class="container">
+
+      <div class="home-intro layout-flex space-between"><span class="eyebrow">PLAY. CONNECT. BELONG.</span><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Your city. Your next move.</span></div>
+      <!-- Hero carousel -->
+      <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured venues">
+        <!-- Editorial carousel: fixed content; home.js controls selection and keyboard/swipe behavior. -->
+<div data-slides>
+    <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="1 of 3" >
+      <img src="assets/images/hero-football-pitch-night.jpg" alt="Floodlit football pitch at night" fetchpriority="high" draggable="false">
+      <div class="hero__caption">
+        <span class="hero__eyebrow">01 / 03 · Courts and pitches</span>
+        <h2 class="hero__title">Good games.<br>Great company.</h2>
+        <p class="hero__text">The pitch, the people, the perfect evening. Find your next place to play in Amman.</p>
+        <div class="hero__cta"><a class="btn btn-primary btn-lg" href="items.html?category=football" >Find your pitch</a></div>
+      </div>
+    </div>
+    <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+      <img src="assets/images/hero-padel-court-indoor.jpg" alt="Blue padel court with rackets and balls" loading="lazy" draggable="false">
+      <div class="hero__caption">
+        <span class="hero__eyebrow">02 / 03 · Padel and tennis</span>
+        <h2 class="hero__title">Your court.<br>Your kind of play.</h2>
+        <p class="hero__text">Indoor and outdoor courts, with rackets for hire.</p>
+        <div class="hero__cta"><a class="btn btn-primary btn-lg" href="items.html?category=padel" tabindex="-1">Find a court</a></div>
+      </div>
+    </div>
+    <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+      <img src="assets/images/hero-conference-room.jpg" alt="Conference room with a long table and city views" loading="lazy" draggable="false">
+      <div class="hero__caption">
+        <span class="hero__eyebrow">03 / 03 · Meeting and study rooms</span>
+        <h2 class="hero__title">Room to think.<br>Space to grow.</h2>
+        <p class="hero__text">From quiet study rooms to 14-seat boardrooms.</p>
+        <div class="hero__cta"><a class="btn btn-primary btn-lg" href="items.html?category=meeting" tabindex="-1">Browse rooms</a></div>
+      </div>
+    </div></div>
+        <button class="icon-btn hero__arrow hero__arrow--prev" type="button" data-prev aria-label="Previous slide"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+        <button class="icon-btn hero__arrow hero__arrow--next" type="button" data-next aria-label="Next slide"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+        <div class="dots hero__dots" data-dots><button class="dot" type="button" aria-label="Show slide 1"></button><button class="dot" type="button" aria-label="Show slide 2"></button><button class="dot" type="button" aria-label="Show slide 3"></button></div>
+      </section>
+
+      <!-- Categories: data-driven counts/cards from the demo catalogue; home.js owns slider behavior. -->
+      <section class="section slider" id="categories" aria-labelledby="categories-title">
+        <div class="section-head layout-flex space-between">
+          <div><span class="eyebrow">FIND YOUR THING</span><h2 class="section-title" id="categories-title">A space for every mood.</h2></div>
+          <div class="slider-controls layout-flex">
+            <button class="icon-btn" type="button" data-prev aria-label="Previous categories"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+            <button class="icon-btn" type="button" data-next aria-label="Next categories"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+          </div>
+        </div>
+        <div class="slider__track slider__track--cats" data-track></div>
+        <div class="dots" data-dots></div>
+      </section>
+
+      <!-- Featured facilities: runtime catalogue ranking; sample ratings are not verified reviews. -->
+      <section class="section slider" id="best-rating" aria-labelledby="best-title">
+        <div class="section-head layout-flex space-between">
+          <div>
+            <span class="eyebrow">EXPLORE THE COLLECTION</span><h2 class="section-title" id="best-title">Worth making plans for.</h2>
+            <p class="section-sub">A few highlights from our catalogue. Ratings shown are sample data.</p>
+          </div>
+          <div class="slider-controls layout-flex">
+            <button class="icon-btn" type="button" data-prev aria-label="Previous venues"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+            <button class="icon-btn" type="button" data-next aria-label="Next venues"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+          </div>
+        </div>
+        <div class="slider__track slider__track--peek" data-track></div>
+      </section>
+
+      <section class="editorial-section layout-grid clip" aria-labelledby="room-title">
+        <img src="assets/images/meeting-room-city.jpg" alt="A bright meeting room overlooking the city" loading="lazy" width="640" height="420">
+        <div><span class="eyebrow">A LITTLE SPACE. A LOT OF POSSIBILITY.</span><h2 id="room-title">Big ideas need<br>a good place to start.</h2><p>Find your focus, bring the team together, or settle in for a productive afternoon. Discover rooms that fit your rhythm.</p><a class="btn btn-secondary" href="items.html?category=meeting">Explore meeting rooms <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div>
+      </section>
+      <section class="how-section section" aria-labelledby="how-title">
+        <div class="section-head layout-flex space-between"><div><span class="eyebrow">LESS PLANNING. MORE LIVING.</span><h2 class="section-title" id="how-title">Your next plan, in three steps.</h2></div><a class="text-link" href="info.html#how-it-works">How it works <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div>
+        <div class="steps layout-grid"><article><span>01</span><h3>Find your space</h3><p>Choose your activity and neighbourhood. Find a place that feels right.</p></article><article><span>02</span><h3>Make it your time</h3><p>Pick a date, explore demo availability and choose how long you’ll stay.</p></article><article><span>03</span><h3>Keep your plans together</h3><p>Try a demo booking and manage it from your personal booking page.</p></article></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- partial:footer -->
+<!-- Shared informational footer. Keep links synchronized through tools/build-html.cjs. -->
+<footer id="site-footer" class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div class="site-footer__about">
+            
+    <a class="brand brand--footer layout-inline align-center no-shrink" href="index.html" aria-label="shabab home">
+      <span class="brand__mark">
+  <img
+    src="assets/images/shabab-favicon-olive-white.ico.png"
+    alt=""
+    width="36"
+    height="36"
+  >
+</span>
+      <span class="brand__word">shabab</span>
+    </a>
+            <p>Make room for a good day. Discover places to play, meet and focus across Amman.</p>
+          </div>
+          
+      <nav aria-label="About">
+        <h3>About</h3>
+        <ul><li><a href="info.html#who-we-are">Who we are</a></li><li><a href="info.html#how-it-works">How it works</a></li><li><a href="info.html#terms">Terms of use</a></li></ul>
+      </nav>
+          
+      <nav aria-label="Support">
+        <h3>Support</h3>
+        <ul><li><a href="info.html#help-center">Help center</a></li><li><a href="info.html#contact">Contact us</a></li><li><a href="info.html#report">Report a problem</a></li></ul>
+      </nav>
+          
+      <nav aria-label="Partners">
+        <h3>Partners</h3>
+        <ul><li><a href="info.html#our-partners">Our partners</a></li><li><a href="info.html#become-a-partner">Become a partner</a></li><li><a href="login.html?partner=1">Partner sign in</a></li></ul>
+      </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <span>Demo experience · No real reservations or payments</span>
+          <span>© 2026 SHABAB · Made for your next move.</span>
+        </div>
+      </div>
+</footer>
+<!-- /partial:footer -->
+
+  <!-- partial:feedback -->
+<!-- Present before messages arrive so assistive technology can announce changes. -->
+<div class="toast-region" role="status" aria-live="polite"></div>
+<template id="toast-template"><div class="app-toast"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-check" class="lucide lucide-circle-check" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span>{{message}}{{link}}</span></div></template>
+<template id="toast-link-template"> <a href="{{href}}">{{label}}</a></template>
+<template id="rating-template"><span class="rating layout-inline align-center" title="Sample catalogue rating" aria-label="Sample rating {{value}} out of 5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star" class="lucide lucide-star" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>{{formatted}}</span></template>
+<template id="slider-dot-template"><button class="dot" type="button" aria-label="Go to position {{position}} of {{count}}"></button></template>
+<template id="select-option-template"><option value="{{value}}">{{label}}</option></template>
+<!-- /partial:feedback -->
+  <!-- partial:cards -->
+<!-- Reusable runtime records. All substitutions are escaped by the page controllers. -->
+<template id="facility-card-template">
+  <article class="facility-card layout-flex flow-column clip">
+    <a class="facility-card__media" href="item.html?id={{id}}" aria-label="Explore {{name}}">
+      <span class="media-label">{{category}}</span>
+      <img src="{{image}}" alt="{{name}} — {{imageType}}" loading="lazy" draggable="false" width="640" height="420">
+    </a>
+    <div class="facility-card__body layout-flex flow-column grow">
+      <div class="facility-card__top layout-flex space-between align-start">
+        <div><h3 class="facility-card__name">{{name}}</h3><p class="facility-card__type">{{type}}</p></div>
+        {{rating}}
+      </div>
+      <p class="facility-card__meta layout-flex align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>{{location}}, Amman</p>
+      <div class="facility-card__foot layout-flex align-center space-between flow-wrap push-bottom">
+        <span class="price"><strong>{{price}} JOD</strong> / hour</span>
+        <a class="btn btn-primary btn-sm" href="item.html?id={{id}}" aria-label="View {{name}}">Explore <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+      </div>
+    </div>
+  </article>
+</template>
+<template id="category-card-template">
+  <a class="cat-card" href="items.html?category={{id}}" draggable="false">
+    <img class="cat-card__img" src="{{image}}" alt="" loading="lazy" draggable="false">
+    <span class="cat-card__body">
+      <span class="cat-card__name">{{name}}</span>
+      <span class="cat-card__meta">{{count}} {{unit}} · {{hint}}</span>
+    </span>
+    <span class="cat-card__go"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+  </a>
+</template>
+<!-- /partial:cards -->
+
+  <script src="assets/js/demo/catalogue.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages/home.js"></script>
+</body>
+</html>

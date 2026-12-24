@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My bookings — shabab</title>
+  <link rel="stylesheet" href="assets/css/foundation.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Tajawal:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+</head>
+<body data-page="bookings">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- partial:header -->
+<!-- Shared navigation. TODO(BACKEND-INTEGRATION): move to _Layout.cshtml; bind identity on the server. -->
+<header id="site-header" class="site-header">
+      <div class="container site-header__inner layout-flex align-center">
+        <div class="site-header__left layout-flex align-center">
+          <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" class="lucide lucide-menu state-icon--off" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x state-icon--on" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+          
+    <a class="brand layout-inline align-center no-shrink" href="index.html" aria-label="shabab home">
+      <span class="brand__mark">
+  <img
+    src="assets/images/shabab-favicon-olive-white.ico.png"
+    alt=""
+    width="36"
+    height="36"
+  >
+</span>
+      <span class="brand__word">shabab</span>
+    </a>
+          <nav class="desktop-nav" aria-label="Main navigation">
+            <a href="index.html" >Home</a>
+            <a href="items.html" >Explore facilities</a>
+            <a href="bookings.html" aria-current="page" >My bookings</a>
+          </nav>
+        </div>
+        <div class="site-header__right layout-flex align-center">
+          <details class="city-picker positioned"><summary aria-label="Choose city"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span>Amman</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-down" class="lucide lucide-chevron-down" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="city-picker__panel"><strong>Choose city</strong><a href="items.html" data-city="Amman"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Amman <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></a><p>Our current catalogue is in Amman.</p></div></details>
+          <div class="language positioned no-shrink"><button class="language__trigger" type="button" aria-label="Choose language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu"><span class="language__code" translate="no">EN</span><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button><div class="language__menu" id="language-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" data-language="en" aria-checked="true" tabindex="-1"><span lang="en" dir="ltr" translate="no">English</span><span class="language__check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" data-language="ar" aria-checked="false" tabindex="-1"><span lang="ar" dir="rtl" translate="no">العربية</span><span class="language__check" aria-hidden="true">✓</span></button></div></div>
+          <a class="btn btn-primary login-link" href="login.html">Login <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up-right" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+          <div class="profile positioned" hidden>
+            <button class="profile__trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="profile-menu" aria-label="Account menu">
+              <img src="assets/images/avatar-user.jpg" alt="" width="34" height="34">
+            </button>
+            <div class="profile__menu" id="profile-menu" role="menu" aria-label="Account">
+              <div class="profile__head layout-flex align-center">
+                <img src="assets/images/avatar-user.jpg" alt="Profile photo of " width="44" height="44">
+                <div>
+                  <div class="profile__name"></div>
+                  <div class="profile__email" title=""></div>
+                </div>
+              </div>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="account.html#profile"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-round-pen" class="lucide lucide-user-round-pen" aria-hidden="true"><path d="M2 21a8 8 0 0 1 10.821-7.487"></path><path d="M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path><circle cx="10" cy="8" r="5"></circle></svg> Edit Profile</a>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="bookings.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-check" class="lucide lucide-calendar-check" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m9 16 2 2 4-4"></path></svg> My Bookings</a>
+              <a class="profile__item layout-flex align-center full-width" role="menuitem" href="account.html#settings"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" class="lucide lucide-settings" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg> Settings</a>
+              <div class="profile__sep" role="separator"></div>
+              <button class="profile__item profile__item--danger layout-flex align-center full-width" role="menuitem" type="button" data-action="logout"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg> Log Out</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Main">
+        <a href="index.html" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="house" class="lucide lucide-house" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg> Home</a>
+        <a href="items.html" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" class="lucide lucide-layout-grid" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg> All facilities</a>
+        <a href="bookings.html" aria-current="page" ><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="history" class="lucide lucide-history" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l4 2"></path></svg> My bookings</a>
+      </nav>
+</header>
+<!-- /partial:header -->
+
+  <main id="main" class="page">
+    <div class="container">
+      <div class="bookings-head layout-flex space-between align-end flow-wrap">
+        <div>
+          <span class="eyebrow">TIME WELL SPENT</span><h1 class="page-title">My Bookings</h1>
+          <p class="page-sub">Your next game, meeting or moment of focus — all in one place.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Booking period">
+          <button class="tab" role="tab" type="button" data-tab="upcoming" aria-selected="true" aria-controls="booking-list">Upcoming</button>
+          <button class="tab" role="tab" type="button" data-tab="past" aria-selected="false" aria-controls="booking-list">Past</button>
+          <button class="tab" role="tab" type="button" data-tab="all" aria-selected="false" aria-controls="booking-list">All</button>
+        </div>
+      </div>
+
+      <p class="demo-notice">Demo reservations saved in this browser only. No real venue is reserved.</p>
+      <div class="bookings-layout layout-grid align-start">
+        <!-- Booking history: identity-scoped demo records. TODO(BACKEND-INTEGRATION): query only the authenticated owner. -->
+        <div class="booking-list layout-grid" id="booking-list" role="tabpanel" aria-live="polite"></div>
+
+        <aside class="side-panel" aria-label="Booking tools">
+          <div class="panel">
+            <div class="field layout-grid">
+              <label class="label" for="filter-date">Date</label>
+              <div class="input-icon positioned">
+                <input class="form-control" type="date" id="filter-date" name="date">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>
+              </div>
+              <button class="filters__reset booking-clear-date" type="button" id="clear-date" hidden>Show all dates</button>
+            </div>
+            <div class="stat-row layout-grid booking-stats">
+              <div class="stat"><strong id="stat-upcoming">0</strong><span>Upcoming</span></div>
+              <div class="stat"><strong id="stat-hours">0</strong><span>Hours</span></div>
+              <div class="stat"><strong id="stat-past">0</strong><span>Completed</span></div>
+            </div>
+          </div>
+          <a class="btn btn-primary btn-lg full-width" href="items.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg> New booking</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- partial:footer -->
+<!-- Shared informational footer. Keep links synchronized through tools/build-html.cjs. -->
+<footer id="site-footer" class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div class="site-footer__about">
+            
+    <a class="brand brand--footer layout-inline align-center no-shrink" href="index.html" aria-label="shabab home">
+      <span class="brand__mark">
+  <img
+    src="assets/images/shabab-favicon-olive-white.ico.png"
+    alt=""
+    width="36"
+    height="36"
+  >
+</span>
+      <span class="brand__word">shabab</span>
+    </a>
+            <p>Make room for a good day. Discover places to play, meet and focus across Amman.</p>
+          </div>
+          
+      <nav aria-label="About">
+        <h3>About</h3>
+        <ul><li><a href="info.html#who-we-are">Who we are</a></li><li><a href="info.html#how-it-works">How it works</a></li><li><a href="info.html#terms">Terms of use</a></li></ul>
+      </nav>
+          
+      <nav aria-label="Support">
+        <h3>Support</h3>
+        <ul><li><a href="info.html#help-center">Help center</a></li><li><a href="info.html#contact">Contact us</a></li><li><a href="info.html#report">Report a problem</a></li></ul>
+      </nav>
+          
+      <nav aria-label="Partners">
+        <h3>Partners</h3>
+        <ul><li><a href="info.html#our-partners">Our partners</a></li><li><a href="info.html#become-a-partner">Become a partner</a></li><li><a href="login.html?partner=1">Partner sign in</a></li></ul>
+      </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <span>Demo experience · No real reservations or payments</span>
+          <span>© 2026 SHABAB · Made for your next move.</span>
+        </div>
+      </div>
+</footer>
+<!-- /partial:footer -->
+
+<!-- Guest booking state: identity remains a browser-local demonstration. -->
+<template id="guest-bookings-template"><div class="empty"><span class="empty__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-heart" class="lucide lucide-calendar-heart" aria-hidden="true"><path d="M3 10h18V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7"></path><path d="M8 2v4"></path><path d="M16 2v4"></path><path d="M21.29 14.7a2.43 2.43 0 0 0-2.65-.52c-.3.12-.57.3-.8.53l-.34.34-.35-.34a2.43 2.43 0 0 0-2.65-.53c-.3.12-.56.3-.79.53-.95.94-1 2.53.2 3.74L17.5 22l3.6-3.55c1.2-1.21 1.14-2.8.19-3.74Z"></path></svg></span><h2>Your plans belong here.</h2><p>Log in to create and manage your browser-local demo bookings.</p><a class="btn btn-primary" href="{{loginURL}}">Login to view bookings</a></div></template>
+<template id="booking-card-template">
+  <article class="booking-item {{featured}}">
+    <div class="booking-item__img"><img src="{{image}}" alt="{{name}}" loading="lazy"></div>
+    <div>
+      <h2 class="booking-item__name">{{name}}</h2>
+      <p class="booking-item__type">{{type}} · {{location}}</p>
+      <div class="booking-item__when layout-flex flow-wrap">
+        <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar" class="lucide lucide-calendar" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>{{date}}</span>
+        <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>{{start}} – {{end}}</span>
+        <span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="hourglass" class="lucide lucide-hourglass" aria-hidden="true"><path d="M5 22h14"></path><path d="M5 2h14"></path><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"></path><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"></path></svg>{{duration}}</span>
+      </div>
+      {{notice}}
+    </div>
+    <div class="booking-item__side">
+      {{attention}}{{status}}
+      <strong class="booking-total">{{total}} JOD <small>total</small></strong><div class="booking-item__actions layout-flex flow-wrap">
+        <a class="btn btn-secondary btn-sm" href="item.html?id={{facilityId}}">View</a>{{cancel}}
+      </div>
+    </div>
+  </article>
+</template>
+<template id="booking-notice-template"><p class="booking-item__notice layout-flex align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="info" class="lucide lucide-info" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Sample pending status. No venue confirmation is sent.</p></template>
+<template id="booking-attention-template"><span class="alert-dot" title="Needs attention"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-alert" class="lucide lucide-circle-alert" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></svg><span class="visually-hidden">Needs attention</span></span></template>
+<template id="booking-cancel-template"><button class="btn btn-danger btn-sm" type="button" data-cancel="{{id}}">Cancel</button></template>
+<template id="booking-keep-template"><button class="btn btn-secondary btn-sm" type="button" data-keep>Keep booking</button></template>
+<template id="empty-bookings-template"><div class="empty">
+  <span class="empty__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-x" class="lucide lucide-calendar-x" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="m14 14-4 4"></path><path d="m10 14 4 4"></path></svg></span>
+  <h3>{{title}}</h3><p>{{description}}</p>
+  <a class="btn btn-primary" href="items.html">Book a venue</a>
+</div></template>
+<template id="status-confirmed-template"><span class="status status--confirmed layout-inline align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-check" class="lucide lucide-circle-check" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Confirmed</span></template>
+<template id="status-pending-template"><span class="status status--pending layout-inline align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock-alert" class="lucide lucide-clock-alert" aria-hidden="true"><path d="M12 6v6l4 2"></path><path d="M16 21.16a10 10 0 1 1 5-13.516"></path><path d="M20 11.5v6"></path><path d="M20 21.5h.01"></path></svg>Awaiting confirmation</span></template>
+<template id="status-completed-template"><span class="status status--completed layout-inline align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-check-big" class="lucide lucide-circle-check-big" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>Completed</span></template>
+<template id="status-cancelled-template"><span class="status status--cancelled layout-inline align-center"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-x" class="lucide lucide-circle-x" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>Cancelled</span></template>
+  <!-- partial:feedback -->
+<!-- Present before messages arrive so assistive technology can announce changes. -->
+<div class="toast-region" role="status" aria-live="polite"></div>
+<template id="toast-template"><div class="app-toast"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-check" class="lucide lucide-circle-check" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span>{{message}}{{link}}</span></div></template>
+<template id="toast-link-template"> <a href="{{href}}">{{label}}</a></template>
+<template id="rating-template"><span class="rating layout-inline align-center" title="Sample catalogue rating" aria-label="Sample rating {{value}} out of 5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="star" class="lucide lucide-star" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>{{formatted}}</span></template>
+<template id="slider-dot-template"><button class="dot" type="button" aria-label="Go to position {{position}} of {{count}}"></button></template>
+<template id="select-option-template"><option value="{{value}}">{{label}}</option></template>
+<!-- /partial:feedback -->
+
+  <script src="assets/js/demo/catalogue.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages/bookings.js"></script>
+</body>
+</html>

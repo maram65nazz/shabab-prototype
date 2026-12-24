@@ -1,0 +1,58 @@
+/* SHABAB's small browser foundation and shared layout vocabulary.
+ * Only primitives used by these seven pages live here; theme.css owns the design.
+ */
+html { font-size: 16px; }
+body { font-weight: 400; }
+button, input, select, textarea { margin: 0; }
+button, select { text-transform: none; }
+button { border-radius: 0; }
+button:focus:not(:focus-visible) { outline: 0; }
+label { display: inline-block; }
+fieldset { min-inline-size: 0; border: 0; margin: 0; padding: 0; }
+legend { padding: 0; margin: 0; font-size: inherit; line-height: inherit; }
+summary { display: list-item; cursor: pointer; }
+hr { color: inherit; opacity: .25; }
+strong, b { font-weight: bolder; }
+h1, h2, h3, h4 { font-weight: bold; }
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.17em; }
+h4 { font-size: 1em; }
+small { font-size: smaller; }
+svg { vertical-align: baseline; }
+a:hover { color: inherit; }
+input[type="search"] { appearance: textfield; outline-offset: -2px; }
+input[type="search"]::-webkit-search-decoration { appearance: none; }
+input[type="search"]::-webkit-search-cancel-button { cursor: pointer; filter: grayscale(1); }
+input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+input[type="date"]::-webkit-datetime-edit-day-field,
+input[type="date"]::-webkit-datetime-edit-month-field,
+input[type="date"]::-webkit-datetime-edit-year-field,
+input[type="date"]::-webkit-datetime-edit-text { padding: 0; }
+.form-control, .form-select { display: block; appearance: none; line-height: inherit; font-weight: 400; }
+.form-select { background-size: 16px 16px; }
+.btn { text-align: center; vertical-align: middle; user-select: none; }
+.btn:disabled { pointer-events: none; }
+.visually-hidden { position: absolute; inline-size: 1px; block-size: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* Explicit layout helpers, with no framework or responsive utility dependency. */
+.layout-flex { display: flex; }
+.layout-inline { display: inline-flex; }
+.layout-grid { display: grid; }
+.flow-column { flex-direction: column; }
+.flow-wrap { flex-wrap: wrap; }
+.grow { flex-grow: 1; }
+.no-shrink { flex-shrink: 0; }
+.align-center { align-items: center; }
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.space-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.push-bottom { margin-block-start: auto; }
+.positioned { position: relative; }
+.clip { overflow: hidden; }
+.full-width { width: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" fill="none">
+  <defs>
+    <linearGradient id="fadeLeft" x1="0" x2="450" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5A822D" stop-opacity=".16"/><stop offset="1" stop-color="#5A822D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="1600" x2="1130" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5A822D" stop-opacity=".17"/><stop offset="1" stop-color="#5A822D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stream" x1="-20" y1="700" x2="1640" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5A822D" stop-opacity=".17"/><stop offset=".5" stop-color="#5A822D" stop-opacity=".06"/><stop offset="1" stop-color="#5A822D" stop-opacity=".18"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#5A822D" opacity=".33"/></pattern>
+    <pattern id="crosses" x="0" y="0" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M25 28h6M28 25v6" stroke="#5A822D" stroke-width="1" opacity=".20" stroke-linecap="round"/></pattern>
+    <pattern id="mesh" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><path d="M0 0H28M0 0V28" stroke="#5A822D" stroke-opacity=".18" stroke-width=".8"/></pattern>
+    <!-- Vertical feathering lets the ornamental tile repeat without harsh bands. -->
+    <linearGradient id="tile-fade" x1="0" y1="0" x2="0" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".14" stop-color="white"/>
+      <stop offset=".84" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="soft-tile" x="0" y="0" width="1600" height="1040" maskUnits="userSpaceOnUse"><rect width="1600" height="1040" fill="url(#tile-fade)"/></mask>
+  </defs>
+  <g mask="url(#soft-tile)">
+  <!-- Soft outer-edge color pools, behind the content -->
+  <ellipse cx="-100" cy="280" rx="440" ry="460" fill="url(#fadeLeft)"/>
+  <ellipse cx="1700" cy="800" rx="490" ry="530" fill="url(#fadeRight)"/>
+  <!-- Architectural arcs, inspired by court circles -->
+  <g stroke="#5A822D" stroke-width="1.6" stroke-opacity=".29">
+    <circle cx="-76" cy="244" r="174"/><circle cx="-76" cy="244" r="216"/><circle cx="-76" cy="244" r="258"/><circle cx="-76" cy="244" r="303"/>
+    <path d="M-50 244H218M-76 42v428" stroke-dasharray="8 10" stroke-opacity=".45"/>
+  </g>
+  <g stroke="#5A822D" stroke-width="1.45" stroke-opacity=".28">
+    <circle cx="1665" cy="809" r="155"/><circle cx="1665" cy="809" r="194"/><circle cx="1665" cy="809" r="233"/><circle cx="1665" cy="809" r="273"/>
+    <path d="M1360 808H1600M1490 690v260" stroke-dasharray="6 11" stroke-opacity=".55"/>
+  </g>
+  <!-- Accent goal-box outlines on right -->
+  <g transform="translate(1410 70) rotate(13 105 140)" stroke="#5A822D" stroke-opacity=".2" stroke-width="1.5">
+    <rect x="0" y="0" width="310" height="350" rx="14"/>
+    <rect x="49" y="60" width="260" height="230" rx="4"/>
+    <path d="M105 108h205v134H105a67 67 0 0 1 0-134Z"/>
+    <circle cx="305" cy="175" r="7"/>
+  </g>
+  <!-- fine technical line netting and speckle clusters -->
+  <rect x="0" y="600" width="270" height="390" fill="url(#dots)" opacity=".6"/>
+  <rect x="1370" y="330" width="230" height="300" fill="url(#dots)" opacity=".48"/>
+  <path d="M1300 880h300v160h-300z" fill="url(#mesh)" opacity=".34"/>
+  <path d="M0 5h275v130H0z" fill="url(#crosses)" opacity=".8"/>
+  <!-- Elegant flowing stadium-track bands traversing the spaces between sections -->
+  <path d="M-100 630C220 525 370 730 715 635S1290 545 1700 640" stroke="url(#stream)" stroke-width="1.8"/>
+  <path d="M-100 653C220 548 370 753 715 658S1290 568 1700 663" stroke="url(#stream)" stroke-width="1"/>
+  <path d="M-100 676C220 571 370 776 715 681S1290 591 1700 686" stroke="url(#stream)" stroke-width="1"/>
+  <!-- Little court markings and points -->
+  <g fill="#5A822D" opacity=".27">
+    <circle cx="153" cy="556" r="3.5"/><circle cx="153" cy="556" r="9" fill="none" stroke="#5A822D" stroke-width="1.1"/>
+    <circle cx="1470" cy="515" r="3.5"/><circle cx="1470" cy="515" r="9" fill="none" stroke="#5A822D" stroke-width="1.1"/>
+    <circle cx="210" cy="870" r="3.5"/><circle cx="1362" cy="980" r="3"/>
+  </g>
+  <path d="M84 715h38m-19-19v38M1508 549h38m-19-19v38" stroke="#5A822D" stroke-width="1.2" stroke-opacity=".19"/>
+  <path d="M26 918c84-37 163-33 227 8M1370 122c85 3 157 37 218 91" stroke="#5A822D" stroke-width="3" stroke-linecap="round" stroke-opacity=".18"/>
+  </g>
+</svg>
